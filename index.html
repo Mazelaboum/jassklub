@@ -51,7 +51,7 @@ main{max-width:680px;margin:auto;padding:14px max(12px,env(safe-area-inset-right
 #tor button,#tor .datei{width:100%;min-height:52px;display:grid;place-items:center;border:0;border-radius:8px;background:var(--gelb);color:var(--tinte);font:700 18px/1 Barlow,sans-serif;cursor:pointer}#tor .still{background:none;color:var(--kreide);border:1px solid var(--linie)}#tor .datei input{position:absolute;opacity:0;width:1px;height:1px}#tor .datei:focus-within,#tor button:focus-visible{outline:3px solid var(--kreide);outline-offset:2px}#tor button:disabled{opacity:.6}</style>
 </head>
 <body>
-<script src="web.js?20261226204542"></script>
+<script src="web.js?20261226204731"></script>
 <style>
 #meldung{background:var(--gelb);color:var(--tinte);padding:10px 16px;font-weight:600;text-align:center}
 .tafel{background:var(--glanz) var(--schiefer);border:8px solid var(--holz);border-image:var(--rahmen) 1;box-shadow:0 6px 0 var(--tief),inset 0 0 0 2px #0006;padding:4px 6px 10px}
@@ -246,7 +246,7 @@ nav a[aria-current]{color:var(--gelb)}
    je Team an eigenem Ort (ORT). Der Rest der App liest nur KLUB und ORT, darum kann sich nichts mischen.
    Das erste Team «jassklub» behält seine ursprünglichen Speicherorte. */
 const ERSTES='jassklub';
-const STANDARD={id:ERSTES,name:'Jass-Club 42',logo:'karten',ansage:true,
+const STANDARD={id:ERSTES,name:'Jass-Club 42',logo:'42',ansage:true,
   varianten:[['Unten',5],['Oben',6],['Guschti',7],['Mary',8],['Slalom',9],['Frei 1',10],['Frei 2',11],['Coiffeur',12],['Misère',13]],
   match:26,
   einsatz:{chf:1,punkte:10},              // jeder Verlierer zahlt 1 Franken pro 10 Punkte
@@ -256,7 +256,7 @@ const orteVon=id=>id===ERSTES?{spiele:'games',tafel:'live/tafel',kasse:'kasse',s
   :{spiele:`gruppen/${id}/spiele`,tafel:`gruppen/${id}/stand/tafel`,kasse:`gruppen/${id}/kasse`,spieler:`gruppen/${id}/stand/spieler`,ziel:`gruppen/${id}/stand/ziel`,handy:`jass.${id}.`};
 // FOLGE ist nur die Anzeige-Reihenfolge der Varianten. Gespeicherte Punkte bleiben an ihrem Platz, darum darf man auch mit alten Spielen umsortieren.
 /* Teamlogos: eigene Zeichnungen. Figur in Akzentfarbe, Details in Tafelfarbe, darum passen sie zu jedem Thema. */
-const LOGO={
+const LOGO={'42':['42','<g fill="none" stroke="currentColor" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 14L4 41H29M22 29V53"/><path d="M39 23.5C39 17 43.5 13.5 49 13.5S59 17 59 23C59 33 45 41 39 53H60"/></g>',''],
   karten:['Karten','<g stroke="var(--schiefer)" stroke-width="2"><rect x="21" y="13" width="21" height="31" rx="3" transform="rotate(-26 32 54)"/><rect x="21" y="13" width="21" height="31" rx="3" transform="rotate(26 32 54)"/><rect x="21" y="11" width="22" height="34" rx="3"/></g>','<path d="M32 18l3 6.6 7.2.8-5.4 4.8 1.6 7.1-6.4-3.7-6.4 3.7 1.6-7.1-5.4-4.8 7.2-.8z"/>'],
   eichel:['Eichel','<path d="M17 30q0 20 15 28 15-8 15-28z"/><path d="M12 28q0-14 20-14t20 14q0 4-4 4H16q-4 0-4-4z"/><path d="M30 15q-1-6 5-10l3 3q-4 3-3 7z"/>','<path d="M17 24l8 7M25 18l14 13M36 16l10 12M47 24l-8 7M39 18L25 31M28 16L18 28" fill="none" stroke="var(--schiefer)" stroke-width="1.7"/><path d="M23 37q1 9 6 14" fill="none" stroke="var(--schiefer)" stroke-width="2.5" stroke-linecap="round"/>'],
   schelle:['Schelle','<circle cx="32" cy="36" r="20"/><path d="M32 6a7 7 0 1 1-.01 0zm0 4a3 3 0 1 0 .01 0z" fill-rule="evenodd"/>','<path d="M12 34h40M13 39h38" stroke="var(--schiefer)" stroke-width="2"/><path d="M32 43v12" stroke="var(--schiefer)" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="44" r="4"/><path d="M19 28q3-7 9-9" fill="none" stroke="var(--schiefer)" stroke-width="2.5" stroke-linecap="round"/>'],
