@@ -2,7 +2,7 @@
 <html lang="de-CH">
 <head>
 <meta charset="utf-8">
-<title>Jass-Klub Tafel</title>
+<title>JassApp</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Kalam:wght@400;700&display=swap">
 <style>
@@ -33,7 +33,7 @@ main{max-width:680px;margin:auto;padding:14px 12px 96px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <meta name="robots" content="noindex">
-<meta name="apple-mobile-web-app-title" content="Jass-Klub">
+<meta name="apple-mobile-web-app-title" content="JassApp">
 <meta name="theme-color" content="#14513a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
@@ -44,7 +44,7 @@ main{max-width:680px;margin:auto;padding:14px 12px 96px}
 #tor button,#tor .datei{width:100%;min-height:52px;display:grid;place-items:center;border:0;border-radius:8px;background:var(--gelb);color:var(--tinte);font:700 18px/1 Barlow,sans-serif;cursor:pointer}#tor .still{background:none;color:var(--kreide);border:1px solid var(--linie)}#tor .datei input{position:absolute;opacity:0;width:1px;height:1px}#tor .datei:focus-within,#tor button:focus-visible{outline:3px solid var(--kreide);outline-offset:2px}#tor button:disabled{opacity:.6}</style>
 </head>
 <body>
-<script src="web.js?20261226185408"></script>
+<script src="web.js?20261226185536"></script>
 <style>
 #meldung{background:var(--gelb);color:var(--tinte);padding:10px 16px;font-weight:600;text-align:center}
 .tafel{background:var(--glanz) var(--schiefer);border:8px solid var(--holz);border-image:var(--rahmen) 1;box-shadow:0 6px 0 var(--tief),inset 0 0 0 2px #0006;padding:4px 6px 10px}
@@ -238,7 +238,7 @@ nav a[aria-current]{color:var(--gelb)}
    je Team an eigenem Ort (ORT). Der Rest der App liest nur KLUB und ORT, darum kann sich nichts mischen.
    Das erste Team «jassklub» behält seine ursprünglichen Speicherorte. */
 const ERSTES='jassklub';
-const STANDARD={id:ERSTES,name:'Jass-Klub',logo:'karten',ansage:true,
+const STANDARD={id:ERSTES,name:'Jass-Club 42',logo:'karten',ansage:true,
   varianten:[['Unten',5],['Oben',6],['Guschti',7],['Mary',8],['Slalom',9],['Frei 1',10],['Frei 2',11],['Coiffeur',12],['Misère',13]],
   match:26,
   einsatz:{chf:1,punkte:10},              // jeder Verlierer zahlt 1 Franken pro 10 Punkte
